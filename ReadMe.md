@@ -11,10 +11,10 @@
 ### 🚀 About Me
 
 I build scalable, production-ready web applications from frontend to backend. With hands-on experience in authentication systems, real-time databases, cloud deployment, and modern web frameworks, I deliver complete digital solutions that work in the real world.  
-I'm passionate about creating responsive, user-focused applications and solving real-world problems with clean, maintainable code.  
-When I am not building, you will find me exploring new technologies, contributing to open source projects, or mentoring junior developers.
+I'm passionate about creating responsive, user-focused applications and solving real-world problems with clean, maintainable code. Whether architecting a multi-role school portal or shipping a polished business platform, I bring the same commitment to quality and performance to every project.  
+When I'm not building, you'll find me exploring new technologies, contributing to open source projects, or mentoring junior developers.
 
-🔭 &nbsp;I'm currently working on **A German Coaching App, tailored for B2 level German learners**
+🔭 &nbsp;I'm currently working on **A German Language App, tailored for B2 level German learners**
 
 ### 🛠️ Tech Stack
 
@@ -28,8 +28,11 @@ When I am not building, you will find me exploring new technologies, contributin
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
